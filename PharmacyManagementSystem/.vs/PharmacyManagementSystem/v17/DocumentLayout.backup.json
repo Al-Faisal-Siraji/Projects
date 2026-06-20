@@ -1,0 +1,708 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Student Management\\PharmacyManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|d:\\student management\\pharmacymanagementsystem\\manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\manageusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:manageusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\medicinemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:medicinemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\givenorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:givenorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\givenorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:givenorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\customerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:customerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\customerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:customerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\customerdetailshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:customerdetailshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\validmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:validmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\updateprofileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:updateprofileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\specificdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:specificdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\sellmedicineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:sellmedicineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\sellerdeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:sellerdeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\orderdetailsshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:orderdetailsshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\medicinemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:medicinemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\manageusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:manageusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\managerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:managerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\managecategoryandcompanyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:managecategoryandcompanyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\completedorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:completedorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\companymanageview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:companymanageview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\admindeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:admindeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\sellmedicineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:sellmedicineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\orderdetailsshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:orderdetailsshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\sellerdeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:sellerdeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\customerdetailshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:customerdetailshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\managecategoryandcompanyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:managecategoryandcompanyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\admindeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:admindeshboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\specificdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:specificdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\updateprofileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:updateprofileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\completedorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:completedorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\companymanageview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:companymanageview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\validmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:validmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\managerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:managerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|D:\\Student Management\\PharmacyManagementSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1F73B-2E36-44B2-9CD1-4FC226C435C2}|PharmacyManagementSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CustomerView.cs",
+              "RelativeDocumentMoniker": "CustomerView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CustomerView.cs",
+              "RelativeToolTip": "CustomerView.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:38:06.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GivenOrders.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\GivenOrders.cs",
+              "RelativeDocumentMoniker": "GivenOrders.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\GivenOrders.cs [Design]",
+              "RelativeToolTip": "GivenOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:58:03.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GivenOrders.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\GivenOrders.cs",
+              "RelativeDocumentMoniker": "GivenOrders.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\GivenOrders.cs",
+              "RelativeToolTip": "GivenOrders.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAywFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:07:58.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicineManage.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\MedicineManage.cs",
+              "RelativeDocumentMoniker": "MedicineManage.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\MedicineManage.cs",
+              "RelativeToolTip": "MedicineManage.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAADwvzsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T19:37:20.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageUserType.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageUserType.cs",
+              "RelativeDocumentMoniker": "ManageUserType.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageUserType.cs",
+              "RelativeToolTip": "ManageUserType.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswN4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T12:36:00.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageUser.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageUser.cs",
+              "RelativeDocumentMoniker": "ManageUser.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageUser.cs",
+              "RelativeToolTip": "ManageUser.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwDAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T11:24:49.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CustomerView.cs",
+              "RelativeDocumentMoniker": "CustomerView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CustomerView.cs [Design]",
+              "RelativeToolTip": "CustomerView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:33:25.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerDetailShow.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CustomerDetailShow.cs",
+              "RelativeDocumentMoniker": "CustomerDetailShow.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CustomerDetailShow.cs [Design]",
+              "RelativeToolTip": "CustomerDetailShow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:03:07.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ValidMedicine.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ValidMedicine.cs",
+              "RelativeDocumentMoniker": "ValidMedicine.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ValidMedicine.cs [Design]",
+              "RelativeToolTip": "ValidMedicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:54:53.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateProfileView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\UpdateProfileView.cs",
+              "RelativeDocumentMoniker": "UpdateProfileView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\UpdateProfileView.cs [Design]",
+              "RelativeToolTip": "UpdateProfileView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:49:43.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "specificDetailForm.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\specificDetailForm.cs",
+              "RelativeDocumentMoniker": "specificDetailForm.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\specificDetailForm.cs [Design]",
+              "RelativeToolTip": "specificDetailForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:11:36.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SignUp.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SignUp.cs",
+              "RelativeDocumentMoniker": "SignUp.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SignUp.cs [Design]",
+              "RelativeToolTip": "SignUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:35:27.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SellMedicineView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SellMedicineView.cs",
+              "RelativeDocumentMoniker": "SellMedicineView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SellMedicineView.cs [Design]",
+              "RelativeToolTip": "SellMedicineView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:12:44.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SellerDeshboard.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SellerDeshboard.cs",
+              "RelativeDocumentMoniker": "SellerDeshboard.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SellerDeshboard.cs [Design]",
+              "RelativeToolTip": "SellerDeshboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:57:41.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlaceOrder.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\PlaceOrder.cs",
+              "RelativeDocumentMoniker": "PlaceOrder.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\PlaceOrder.cs [Design]",
+              "RelativeToolTip": "PlaceOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:33:11.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderDetailsShow.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\OrderDetailsShow.cs",
+              "RelativeDocumentMoniker": "OrderDetailsShow.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\OrderDetailsShow.cs [Design]",
+              "RelativeToolTip": "OrderDetailsShow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:57:04.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MedicineManage.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\MedicineManage.cs",
+              "RelativeDocumentMoniker": "MedicineManage.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\MedicineManage.cs [Design]",
+              "RelativeToolTip": "MedicineManage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T19:03:21.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManageUserType.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageUserType.cs",
+              "RelativeDocumentMoniker": "ManageUserType.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageUserType.cs [Design]",
+              "RelativeToolTip": "ManageUserType.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T12:34:25.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManageUser.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageUser.cs",
+              "RelativeDocumentMoniker": "ManageUser.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageUser.cs [Design]",
+              "RelativeToolTip": "ManageUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:45:57.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManagerView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManagerView.cs",
+              "RelativeDocumentMoniker": "ManagerView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManagerView.cs [Design]",
+              "RelativeToolTip": "ManagerView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:43:40.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManageCategoryandCompanyView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageCategoryandCompanyView.cs",
+              "RelativeDocumentMoniker": "ManageCategoryandCompanyView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageCategoryandCompanyView.cs [Design]",
+              "RelativeToolTip": "ManageCategoryandCompanyView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:41:32.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CompletedOrders.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CompletedOrders.cs",
+              "RelativeDocumentMoniker": "CompletedOrders.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CompletedOrders.cs [Design]",
+              "RelativeToolTip": "CompletedOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:30:58.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CompanyManageView.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CompanyManageView.cs",
+              "RelativeDocumentMoniker": "CompanyManageView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CompanyManageView.cs [Design]",
+              "RelativeToolTip": "CompanyManageView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T18:43:45.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminDeshboard.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\AdminDeshboard.cs",
+              "RelativeDocumentMoniker": "AdminDeshboard.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\AdminDeshboard.cs [Design]",
+              "RelativeToolTip": "AdminDeshboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:48:10.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SellMedicineView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SellMedicineView.cs",
+              "RelativeDocumentMoniker": "SellMedicineView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SellMedicineView.cs",
+              "RelativeToolTip": "SellMedicineView.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAqwKIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:36:45.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderDetailsShow.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\OrderDetailsShow.cs",
+              "RelativeDocumentMoniker": "OrderDetailsShow.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\OrderDetailsShow.cs",
+              "RelativeToolTip": "OrderDetailsShow.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:01:04.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SellerDeshboard.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SellerDeshboard.cs",
+              "RelativeDocumentMoniker": "SellerDeshboard.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SellerDeshboard.cs",
+              "RelativeToolTip": "SellerDeshboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:09:26.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerDetailShow.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CustomerDetailShow.cs",
+              "RelativeDocumentMoniker": "CustomerDetailShow.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CustomerDetailShow.cs",
+              "RelativeToolTip": "CustomerDetailShow.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwGUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:13:26.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PlaceOrder.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\PlaceOrder.cs",
+              "RelativeDocumentMoniker": "PlaceOrder.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\PlaceOrder.cs",
+              "RelativeToolTip": "PlaceOrder.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:31:40.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ManageCategoryandCompanyView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManageCategoryandCompanyView.cs",
+              "RelativeDocumentMoniker": "ManageCategoryandCompanyView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManageCategoryandCompanyView.cs",
+              "RelativeToolTip": "ManageCategoryandCompanyView.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwEwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:28:40.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LogIn.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\LogIn.cs",
+              "RelativeDocumentMoniker": "LogIn.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\LogIn.cs [Design]",
+              "RelativeToolTip": "LogIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:56:11.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminDeshboard.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\AdminDeshboard.cs",
+              "RelativeDocumentMoniker": "AdminDeshboard.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\AdminDeshboard.cs",
+              "RelativeToolTip": "AdminDeshboard.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA4wE8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:53:38.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:12:39.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "specificDetailForm.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\specificDetailForm.cs",
+              "RelativeDocumentMoniker": "specificDetailForm.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\specificDetailForm.cs",
+              "RelativeToolTip": "specificDetailForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:14:37.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateProfileView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\UpdateProfileView.cs",
+              "RelativeDocumentMoniker": "UpdateProfileView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\UpdateProfileView.cs",
+              "RelativeToolTip": "UpdateProfileView.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAgwHgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:27:31.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CompletedOrders.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CompletedOrders.cs",
+              "RelativeDocumentMoniker": "CompletedOrders.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CompletedOrders.cs",
+              "RelativeToolTip": "CompletedOrders.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA9wDIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:31:31.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SignUp.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\SignUp.cs",
+              "RelativeDocumentMoniker": "SignUp.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\SignUp.cs",
+              "RelativeToolTip": "SignUp.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwEQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:47:54.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LogIn.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\LogIn.cs",
+              "RelativeDocumentMoniker": "LogIn.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\LogIn.cs",
+              "RelativeToolTip": "LogIn.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv3MAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:19:50.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CompanyManageView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\CompanyManageView.cs",
+              "RelativeDocumentMoniker": "CompanyManageView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\CompanyManageView.cs",
+              "RelativeToolTip": "CompanyManageView.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAywNEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T18:47:43.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ValidMedicine.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ValidMedicine.cs",
+              "RelativeDocumentMoniker": "ValidMedicine.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ValidMedicine.cs",
+              "RelativeToolTip": "ValidMedicine.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:11:04.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ManagerView.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\ManagerView.cs",
+              "RelativeDocumentMoniker": "ManagerView.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\ManagerView.cs",
+              "RelativeToolTip": "ManagerView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:56:24.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:14:42.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\DbHelper.cs",
+              "RelativeDocumentMoniker": "DbHelper.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\DbHelper.cs",
+              "RelativeToolTip": "DbHelper.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvzEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:05:04.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Student Management\\PharmacyManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Student Management\\PharmacyManagementSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:41:33.182Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
